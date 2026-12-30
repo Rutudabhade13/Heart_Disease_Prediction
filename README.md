@@ -144,7 +144,7 @@ The application allows users to enter patient medical details and get a machine 
 
 **Rutuja Dabhade**
 
-GitHub: https://github.com/your-username
+GitHub:https://github.com/Rutudabhade13
 
 ## ⚠️ Disclaimer
 
